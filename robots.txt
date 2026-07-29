@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hussamfazal.github.io/arrayyan-landing/sitemap.xml
